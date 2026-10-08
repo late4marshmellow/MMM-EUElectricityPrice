@@ -117,7 +117,7 @@ Module.register('MMM-EUElectricityPrice', {
     tomorrowDataTimeMinute: 1,       // Minute within that hour
     errorMessage: 'Data could not be fetched.',
     loadingMessage: 'Loading data...',
-    customFont: '@import url(\'https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap\'); font-family: \'Roboto\', sans-serif;', //e.g.  "@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300&display=swap'); font-family: 'Rubik', sans-serif;"
+    customFont: 'font-family: \'Roboto\', sans-serif;', // MagicMirror loads Roboto locally
   },
   getScripts: function () {
     return [this.file('chart-loader.js')];
