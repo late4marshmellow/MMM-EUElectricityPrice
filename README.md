@@ -96,8 +96,8 @@ The module has the following configuration options:
 </tr>
 <tr>
   <td><code>customFont</code></td>
-  <td><code>font-family: 'Roboto', sans-serif;</code></td>
-  <td>Inline CSS for the header and info text. Uses MagicMirror’s locally loaded Roboto by default. For another font, load it in your MagicMirror <code>css/custom.css</code> and set its <code>font-family</code> here. Do not put <code>@import</code> rules in this option.</td>
+  <td><code>''</code></td>
+  <td>Inline CSS for the header and info text. The empty default inherits the active MagicMirror theme font. To use a custom font, load it through MagicMirror’s <code>css/custom.css</code> and set its <code>font-family</code> here.</td>
 </tr>
 
 <!-- Visibility toggles (info area) -->
